@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="site-health" content="SITE-OK">
+  <title>צור קשר · שירה זייגר</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><div class="bg-blob blob-1"></div><div class="bg-blob blob-2"></div></div>
+
+  <header class="nav">
+    <a href="index.html" class="brand"><span class="brand-dot"></span>שירה זייגר <small class="brand-sub">אוטומציות לעסקים</small></a>
+    <nav>
+      <a href="index.html#services">שירותים</a>
+      <a href="index.html#process">איך זה עובד</a>
+      <a href="index.html#faq">שאלות</a>
+      <a href="contact.html" class="nav-cta">לשיחת היכרות</a>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <section class="contact-intro">
+      <span class="pill">צור קשר</span>
+      <h1>בואו נמצא את<br><span class="grad">השעות שהולכות לאיבוד</span></h1>
+      <p class="lead">ספרו לי בכמה מילים מה מעסיק אתכם. אחזור אליכם תוך יום עסקים לתיאום שיחת היכרות קצרה, בלי התחייבות.</p>
+      <ul class="contact-list">
+        <li><span>✉</span> hello@example.com</li>
+        <li><span>☏</span> <a href="tel:+972527296529">052-729-6529</a></li>
+        <li><span>◷</span> ראשון עד חמישי, 9:00–18:00</li>
+      </ul>
+    </section>
+
+    <section class="form-card">
+      <form id="contact-form">
+        <div class="row">
+          <label>שם מלא<input name="name" type="text" required></label>
+          <label>טלפון<input name="phone" type="tel" required></label>
+        </div>
+        <label>אימייל<input name="email" type="email"></label>
+        <label>מה הכי הייתם רוצים לאטמט?
+          <select name="topic">
+            <option>ניהול לידים</option>
+            <option>AI בתוך העסק</option>
+            <option>דוחות אוטומטיים</option>
+            <option>ניטור ותחזוקה</option>
+            <option>עוד לא בטוח/ה</option>
+          </select>
+        </label>
+        <label>ספרו קצת<textarea name="message" rows="4" placeholder="למשל: כל לקוח חדש אני מעתיקה ידנית לשלוש מערכות..."></textarea></label>
+        <button type="submit" class="btn btn-primary full">שליחה</button>
+      </form>
+      <div id="thanks" class="thanks" hidden>
+        <div class="thanks-ico">✓</div>
+        <h3>תודה, קיבלתי!</h3>
+        <p>אחזור אליך תוך יום עסקים.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© שירה זייגר · אוטומציות לעסקים</span>
+    <span class="health">SITE-OK · גרסה 1</span>
+  </footer>
+
+  <script>
+    // אתר הדגמה: הטופס עדיין לא שולח לשום מקום, רק מציג הודעת תודה
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      this.hidden = true;
+      document.getElementById('thanks').hidden = false;
+    });
+  </script>
+</body>
+</html>
